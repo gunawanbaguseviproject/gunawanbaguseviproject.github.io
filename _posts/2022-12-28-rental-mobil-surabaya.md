@@ -5,9 +5,9 @@ data-key: 1
 judul-post: Rental Mobil Surabaya Terpercaya & Resmi Ber-PKP
 kolom: NEWS
 image: /images/storybook-2763846_640.jpg
-nama-penulis: Denny Rakhmad Widi Ashari
+nama-penulis: Denny Rakhmad Widi Ashari, M.E.
 date: 2022-12-28
-modified-date: 2022-12-28
+modified-date: 2026-12-13
 description: 'Panduan memilih rental mobil Surabaya terpercaya di CV. Bagus Evi Trans: armada lengkap, antar-jemput bandara/stasiun, driver profesional, dan tarif transparan.'
 keyword: rental mobil surabaya, sewa mobil surabaya terpercaya, antar jemput bandara juanda, CV. Bagus Evi Trans, bagusevitrans.com
 ---
