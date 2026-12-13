@@ -99,11 +99,9 @@
             </ul>
         </section>
         <section class="card user-reviews padding-small-b">
-            <ul class="listing basic-listing-card">
-                <p class="text-heading gr-mrgn-t">
-                    {{ content }}
-                </p>
-            </ul>
+            <div class="card-panel tentang-article">
+                {{ content | markdownify }}
+            </div>
         </section>
         {% include produk-lain.html %}
         {% include client-review.html %}

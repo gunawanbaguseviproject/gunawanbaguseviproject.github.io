@@ -77,6 +77,7 @@
             <br>
             <ul class="listing basic-listing-card">
                 <div class="row">
+                    {% if page.image and page.image != "" %}
                     <div class="column-product-item">
                         <div class="card">
                             <div>
@@ -91,6 +92,7 @@
                             </div>
                         </div>
                     </div>
+                    {% endif %}
                     <div class="column-post">
                         <div class="card">
                             <span class="rating-small"><amp-img src="/images/star-white.svg" width="10px" height="10px" alt="Review di Google&trade;" title="Hasil Review di Google&trade;" layout="fixed"></amp-img> {{ page.rating }}</span>

@@ -1,0 +1,91 @@
+judul: "Price List Sewa Kendaraan"
+aturan_waktu: "Sewa mobil di tempat kami dihitung per hari / tanggal (bukan 24 jam). Start jam 06.00 – 23.00 WIB terhitung 1 hari."
+ranges:
+  - nama: "Range 1"
+    wilayah: "Surabaya, Sidoarjo"
+    expanded: true
+    items:
+      - { kendaraan: "Avanza FWD", tipe: "Mobil", harga: "Rp 700.000" }
+      - { kendaraan: "Innova Reborn Facelift", tipe: "Mobil", harga: "Rp 850.000" }
+      - { kendaraan: "Innova Venturer", tipe: "Mobil", harga: "Rp 1.150.000" }
+      - { kendaraan: "Innova Zenix G Hybrid", tipe: "Mobil", harga: "Rp 1.200.000" }
+      - { kendaraan: "Innova Zenix Hybrid Q", tipe: "Mobil", harga: "Rp 1.500.000" }
+      - { kendaraan: "Toyota Camry", tipe: "Mobil", harga: "Rp 1.500.000" }
+      - { kendaraan: "Toyota Fortuner GR", tipe: "Mobil", harga: "Rp 1.500.000" }
+      - { kendaraan: "Mitsubishi Pajero", tipe: "Mobil", harga: "Rp 1.500.000" }
+      - { kendaraan: "Toyota Alphard Facelift", tipe: "Mobil", harga: "Rp 2.500.000" }
+      - { kendaraan: "Denza D9 EV", tipe: "Mobil", harga: "Rp 3.000.000" }
+      - { kendaraan: "Toyota Alphard Hybrid", tipe: "Mobil", harga: "Rp 3.250.000" }
+      - { kendaraan: "Mercedes-Benz Sprinter", tipe: "Mobil", harga: "Rp 7.500.000" }
+      - { kendaraan: "Toyota Land Cruiser", tipe: "Mobil", harga: "Rp 12.500.000" }
+      - { kendaraan: "HiAce Commuter", tipe: "Minibus", harga: "Rp 1.200.000" }
+      - { kendaraan: "HiAce Premio", tipe: "Minibus", harga: "Rp 1.400.000" }
+      - { kendaraan: "Elf Long Giga 19 Seat", tipe: "Minibus", harga: "Rp 1.400.000" }
+      - { kendaraan: "HiAce Premio 10 Seat Luxury", tipe: "Minibus", harga: "Rp 2.500.000" }
+
+  - nama: "Range 2"
+    wilayah: "Gresik, Mojokerto, Bangkalan, Lamongan, Jombang, Sampang, Pasuruan"
+    expanded: false
+    items:
+      - { kendaraan: "Avanza FWD", tipe: "Mobil", harga: "Rp 750.000" }
+      - { kendaraan: "Innova Reborn Facelift", tipe: "Mobil", harga: "Rp 900.000" }
+      - { kendaraan: "Innova Zenix G Hybrid", tipe: "Mobil", harga: "Rp 1.300.000" }
+      - { kendaraan: "Toyota Fortuner", tipe: "Mobil", harga: "Rp 1.750.000" }
+      - { kendaraan: "Mitsubishi Pajero", tipe: "Mobil", harga: "Rp 1.750.000" }
+      - { kendaraan: "Toyota Alphard Facelift", tipe: "Mobil", harga: "Rp 3.000.000" }
+      - { kendaraan: "Toyota Alphard New", tipe: "Mobil", harga: "Rp 3.750.000" }
+      - { kendaraan: "HiAce Commuter", tipe: "Minibus", harga: "Rp 1.300.000" }
+      - { kendaraan: "HiAce Premio", tipe: "Minibus", harga: "Rp 1.500.000" }
+      - { kendaraan: "Elf Long 19 Seat", tipe: "Minibus", harga: "Rp 1.600.000" }
+
+  - nama: "Range 3"
+    wilayah: "Malang Kota, Batu, Probolinggo, Nganjuk, Bojonegoro, Kediri, Tuban, Pamekasan"
+    expanded: false
+    items:
+      - { kendaraan: "Avanza FWD", tipe: "Mobil", harga: "Rp 800.000" }
+      - { kendaraan: "Innova Reborn Facelift", tipe: "Mobil", harga: "Rp 950.000" }
+      - { kendaraan: "Innova Zenix G Hybrid", tipe: "Mobil", harga: "Rp 1.400.000" }
+      - { kendaraan: "HiAce Commuter", tipe: "Minibus", harga: "Rp 1.400.000" }
+      - { kendaraan: "HiAce Premio", tipe: "Minibus", harga: "Rp 1.600.000" }
+      - { kendaraan: "Elf Long 19 Seat", tipe: "Minibus", harga: "Rp 1.700.000" }
+
+  - nama: "Range 4"
+    wilayah: "Madiun, Malang Kab, Lumajang, Tulungagung"
+    expanded: false
+    items:
+      - { kendaraan: "Avanza FWD", tipe: "Mobil", harga: "Rp 900.000" }
+      - { kendaraan: "Innova Reborn Facelift", tipe: "Mobil", harga: "Rp 1.000.000" }
+      - { kendaraan: "Innova Zenix G Hybrid", tipe: "Mobil", harga: "Rp 1.500.000" }
+      - { kendaraan: "HiAce Commuter", tipe: "Minibus", harga: "Rp 1.500.000" }
+      - { kendaraan: "HiAce Premio", tipe: "Minibus", harga: "Rp 1.750.000" }
+      - { kendaraan: "Elf Long 19 Seat", tipe: "Minibus", harga: "Rp 1.800.000" }
+
+  - nama: "Range 5"
+    wilayah: "Jember, Situbondo, Bondowoso, Blitar, Trenggalek, Magetan, Ngawi, Ponorogo, Sumenep"
+    expanded: false
+    items:
+      - { kendaraan: "Avanza FWD", tipe: "Mobil", harga: "Rp 950.000" }
+      - { kendaraan: "Innova Reborn Facelift", tipe: "Mobil", harga: "Rp 1.050.000" }
+      - { kendaraan: "Innova Zenix G Hybrid", tipe: "Mobil", harga: "Rp 1.600.000" }
+      - { kendaraan: "HiAce Commuter", tipe: "Minibus", harga: "Rp 1.600.000" }
+      - { kendaraan: "HiAce Premio", tipe: "Minibus", harga: "Rp 1.800.000" }
+      - { kendaraan: "Elf Long 19 Seat", tipe: "Minibus", harga: "Rp 1.900.000" }
+
+  - nama: "Range 6"
+    wilayah: "Pacitan, Banyuwangi (Minimal Sewa 2 Hari)"
+    expanded: false
+    items:
+      - { kendaraan: "Avanza FWD", tipe: "Mobil", harga: "Rp 950.000 / hari (x 2 hari)" }
+      - { kendaraan: "Innova Reborn Facelift", tipe: "Mobil", harga: "Rp 1.050.000 / hari (x 2 hari)" }
+      - { kendaraan: "Innova Zenix G Hybrid", tipe: "Mobil", harga: "Rp 1.650.000 / hari (x 2 hari)" }
+      - { kendaraan: "HiAce Commuter", tipe: "Minibus", harga: "Rp 1.650.000 / hari (x 2 hari)" }
+      - { kendaraan: "HiAce Premio", tipe: "Minibus", harga: "Rp 1.800.000 / hari (x 2 hari)" }
+      - { kendaraan: "Elf Long Giga 19 Seat", tipe: "Minibus", harga: "Rp 2.100.000 / hari (x 2 hari)" }
+
+keterangan:
+  - "Harga sudah termasuk BBM dan Driver."
+  - "Harga belum termasuk tol, parkir, konsumsi driver, dan losmen/penginapan jika menginap di luar kota."
+  - "Harga belum termasuk PPN jika menghendaki penerbitan e-Faktur."
+  - "Khusus tujuan Banyuwangi & Pacitan wajib sewa minimal 2 hari."
+  - "Overtime dikenakan biaya 10% per jam dari harga sewa per hari."
+  - "Untuk tujuan Jawa Tengah, Jabodetabek, Bali, atau jenis kendaraan lain yang tidak tertera di pricelist, silakan hubungi Admin."

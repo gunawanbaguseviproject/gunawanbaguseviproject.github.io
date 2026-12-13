@@ -2,7 +2,7 @@
 <html amp lang="{{ site.lang }}">
 
 <head>
-    <title>{{ page.title }} | {{ site.company }}</title>
+    <title>{{ page.judul-post | default: page.title }} | {{ site.company }}</title>
     {% include metadata.html %}
     <link rel="preload" as="script" href="https://cdn.ampproject.org/v0.js">
     <script async src="https://cdn.ampproject.org/v0.js"></script>
@@ -121,12 +121,12 @@
             <ul class="listing basic-listing-card">
                 <div class="row">
                     <div class="column-product-item">
-                        <div class="card">
+                        <div class="card post-cover">
                             <div>
-                                <amp-carousel lightbox width="16" height="9" layout="responsive" type="slides" autoplay delay="2000">
+                                <amp-carousel lightbox width="3" height="2" layout="responsive" type="slides" autoplay delay="2000">
                                     <figure>
-                                        <amp-img src="{{ page.image }}" width="16" height="9" alt="{{ page.judul-komentar }}" title="{{ page.judul-komentar }}" layout="responsive"></amp-img>
-                                        <figcaption>{{ page.figcaption }} {{ page.judul-komentar }}</figcaption>
+                                        <amp-img src="{{ page.image }}" width="3" height="2" alt="{{ page.judul-post }}" title="{{ page.judul-post }}" layout="responsive"></amp-img>
+                                        <figcaption>{{ page.judul-post }}</figcaption>
                                     </figure>
                                 </amp-carousel>
                             </div>

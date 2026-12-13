@@ -1,31 +1,51 @@
+{% assign seo_title = page.judul-post | default: page.judul-komentar | default: page.title | default: site.company %}
+{% assign seo_description = page.description | default: site.description | default: site.company %}
+{% assign seo_url = site.url | append: page.url | replace: 'index.html', '' %}
+{% if page.image contains 'http' %}
+  {% assign seo_image = page.image %}
+{% elsif page.image %}
+  {% assign seo_image = site.siteurl | append: page.image %}
+{% else %}
+  {% assign seo_image = site.siteurl | append: site.logo %}
+{% endif %}
+{% if page.layout == 'post' %}
+  {% assign og_type = 'article' %}
+{% elsif page.layout == 'product-item' %}
+  {% assign og_type = 'product' %}
+{% else %}
+  {% assign og_type = 'website' %}
+{% endif %}
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">
+{% if page.url == '/404.html' or page.hidden == true %}
+<meta name="robots" content="noindex, follow">
+{% else %}
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+{% endif %}
 <link href="{{ site.icon }}" type="image/x-icon" rel="icon" />
 <link href="{{ site.icon }}" type="image/x-icon" rel="shortcut icon" />
-<link rel="canonical" href="{{ site.url }}{{ page.url | replace:'index.html',''}}">
+<link rel="canonical" href="{{ seo_url }}">
 <meta name="theme-color" content="#{{ site.themecolor }}" />
 <meta name="amp-experiments-opt-in" content="visibility-v2,visibility-v3">
-<meta name="keywords" lang="{{ page.language }}" content="{{ page.keyword }}">
-<!-- This site is optimized with the Yoast SEO plugin v3.6.1 - https://yoast.com/wordpress/plugins/seo/ -->
-<meta name="description" content="{{ page.description }}" />
-<!-- You can use Open Graph tags to customize link previews.Learn more: https://developers.facebook.com/docs/sharing/webmasters -->
+{% if page.keyword %}<meta name="keywords" lang="{{ page.language | default: site.lang }}" content="{{ page.keyword | escape }}">{% endif %}
+<meta name="description" content="{{ seo_description | escape }}" />
 <meta property="fb:app_id" content="{{ site.fb_app_id }}" />
 <meta property="og:locale" content="{{ site.locale }}" />
-<meta property="og:url" content="{{ site.url }}{{ page.url | replace:'index.html',''}}" />
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="{{ site.company }}" />
-<meta property="og:title" content="{{ page.title }} | {{ site.company }}" />
-<meta property="og:description" content="{{ page.description }}" />
-<meta property="og:image" content="{{ site.siteurl }}{{ page.image }}" />
+<meta property="og:url" content="{{ seo_url }}" />
+<meta property="og:type" content="{{ og_type }}" />
+<meta property="og:site_name" content="{{ site.company | escape }}" />
+<meta property="og:title" content="{{ seo_title | escape }} | {{ site.company | escape }}" />
+<meta property="og:description" content="{{ seo_description | escape }}" />
+<meta property="og:image" content="{{ seo_image }}" />
+<meta property="og:image:alt" content="{{ seo_title | escape }}" />
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@{{ site.twitter }}">
-<meta name="twitter:url" content="{{ site.url }}{{ page.url }}" />
+<meta name="twitter:site" content="@{{ site.twitter | replace: 'https://twitter.com/', '' | replace: 'http://twitter.com/', '' | remove: '/' | default: site.creator }}">
+<meta name="twitter:url" content="{{ seo_url }}" />
 <meta name="twitter:creator" content="@{{ site.creator }}">
-<meta name="twitter:title" content="{{ page.title }} | {{ site.company }}">
-<meta name="twitter:description" content="{{ page.description }}">
-<meta name="twitter:image" content="{{ site.siteurl }}{{ page.image }}">
-<!-- / Yoast SEO plugin. -->
+<meta name="twitter:title" content="{{ seo_title | escape }} | {{ site.company | escape }}">
+<meta name="twitter:description" content="{{ seo_description | escape }}">
+<meta name="twitter:image" content="{{ seo_image }}">
 <link rel="manifest" href="/manifest.json">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="apple-touch-icon" sizes="120x120" href="{{ site.icon }}">

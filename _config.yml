@@ -12,6 +12,7 @@ twitter: https://twitter.com/bagusevitrans/
 facebook: https://business.facebook.com/BaguseviTrans/
 instagram: https://www.instagram.com/gunawan.bagusevitrans/
 youtube: 
+copyright_start_year: 2021
 copyright: © Copyright <strong>bagusevitrans.com</strong>. <br>All Rights Reserved and All the trademarks are the property of their respective owners
 whatsapp-float-desktop: https://web.whatsapp.com/send?phone=6281357754513&text=Halo%20Admin%0ACV.%20BAGUS%20EVI%20TRANS%0ARental%20Mobil%20Surabaya%0Ahttps://bagusevitrans.com%0A%0A
 whatsapp-float-phone: https://api.whatsapp.com/send?text=Halo%20Admin%0ACV.%20BAGUS%20EVI%20TRANS%0ARental%20Mobil%20Surabaya%0Ahttps://bagusevitrans.com%0A%0A&phone=6281357754513
@@ -27,11 +28,13 @@ addressCountry: Indonesia
 telephone-kantor: 623199712923
 telephone-detail-kantor: (031) 9971-2923
 telephone: 6281357754513
-telephone-detail: +62813-5775-4513
+telephone-detail: +62 813-5775-4513 (Gunawan)
 telephone2: 6281231279807
-telephone-detail2: +62812-3127-9807
-telephone3: 
-telephone-detail3: 
+telephone-detail2: +62 812-3127-9807 (Siti)
+telephone3: 6285335353417
+telephone-detail3: +62 853-3535-3417 (Evi)
+telephone4: 6282347539145
+telephone-detail4: +62 823-4753-9145 (Bagus)
 fb_app_id: 295931695673344
 DMCA: 9166aa62-b34d-46d9-b6a7-103f7eda92a6
 place_id : ChIJqSOkfO7j1y0RuIfBoI5-RDA
@@ -41,9 +44,9 @@ apk: https://archive.org/download/com.bagusevitras.apps.v1.1/com.bagusevitras.ap
 permalink: pretty
 collections:
   data-slider-desktop:
-    output: true
+    output: false
   data-slider-mobile:
-    output: true
+    output: false
   data-product:
     output: true
     permalink: /harga/:name/

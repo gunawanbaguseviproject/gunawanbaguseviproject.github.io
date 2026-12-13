@@ -69,7 +69,7 @@
             </ul>
             <!-- breadcrumb End -->
             <span class="rating gr-pad-t">
-                <i class="ic-star-filled"></i><i class="ic-star-filled"></i><i class="ic-star-filled"></i><i class="ic-star-filled"></i><i class="ic-star-filled"></i> <span class="hint"><a href="https://www.google.com/maps/place/Rental+Sewa+Mobil+Surabaya+Safarentcar/@-7.330326,112.804811,15z/data=!4m5!3m4!1s0x0:0xcd2583ddfd45ad1e!8m2!3d-7.330326!4d112.804811?hl=id-ID">Rating berdasarkan rating dan ulasan di Google Maps&trade;</a></span>
+                <i class="ic-star-filled"></i><i class="ic-star-filled"></i><i class="ic-star-filled"></i><i class="ic-star-filled"></i><i class="ic-star-filled"></i> <span class="hint"><a href="https://search.google.com/local/review?placeid={{ site.place_id }}" rel="noreferrer">Rating 4,8 dari 100 ulasan di Google Maps&trade;</a></span>
             </span>
             <div class="read-more brand-content">
                 <div class="collapsed" [class]="brandContent[brandContent.currentState].style">
@@ -95,23 +95,29 @@
             </script>
         </amp-state>
         <ul class="listing basic-listing-card">
-            <div class="row">
-                {% for item in site.data-client %}
-                <div class="column-testimoni">
+            <div class="testimoni-grid">
+                {% assign sorted_reviews = site.data-client | sort: 'tanggal-beli' | reverse %}
+                {% for item in sorted_reviews %}
+                <div class="testimoni-card-col">
                     <div class="card">
-                        <a href="{{ item.url }}">
+                        {% if item.image and item.image != "" %}
+                        <a href="{{ item.url }}" class="testimoni-thumb">
                             <amp-img src="{{ item.image }}" width="3" height="2" alt="{{ item.judul-komentar }}" title="{{ item.judul-komentar }}" layout="responsive"></amp-img>
                         </a>
+                        {% endif %}
                         <div class="card-panel">
                             <ul class="basic-listing-card user-reviews">
                                 <a class="heading" href="{{ item.url }}">{{ item.judul-komentar }}</a>
-                                <span class="rating-small"><amp-img src="/images/star-white.svg" width="10px" height="10px" alt="Review di Google&trade;" title="Hasil Review di Google&trade;" layout="fixed"></amp-img> {{ item.rating }}</span>
-                                <span class="gr-mrgn-l">{{ item.nama-unit }}</span>
+                                <div class="testimoni-meta">
+                                    <span class="rating-small"><amp-img src="/images/star-white.svg" width="10px" height="10px" alt="Review di Google&trade;" title="Hasil Review di Google&trade;" layout="fixed"></amp-img> {{ item.rating }}</span>
+                                    <span>{{ item.nama-unit }}</span>
+                                </div>
                                 <p class="info line-clamp line-clamp-3">{{ item.komentar }}</p>
-                                <a href="{{ item.url }}" title="{{ item.judul-komentar }}" class="font16 text-accent">
-                                    Baca Selengkapnya </a>
-                                <p class="text-heading gr-mrgn-t">{{ item.nama-client }}</p>
-                                <span class="hint gr-mrgn-b">{{ item.tanggal-beli | date: "%-d %B %Y" }}</span>
+                                <div class="testimoni-footer">
+                                    <a href="{{ item.url }}" title="{{ item.judul-komentar }}" class="font16 text-accent">Baca Selengkapnya</a>
+                                    <p class="text-heading gr-mrgn-t">{{ item.nama-client }}</p>
+                                    <span class="hint gr-mrgn-b">{{ item.tanggal-beli | date: "%-d %B %Y" }}</span>
+                                </div>
                             </ul>
                         </div>
                     </div>

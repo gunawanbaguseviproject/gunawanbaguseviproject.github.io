@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Adarent CMS Bagus Evi Trans</title>
+  <link rel="icon" type="image/png" href="https://cloud.klikada.com/image/klikada-logo-lingkaran.png" />
+  <link rel="preconnect" href="https://unpkg.com" />
+  <style>
+    :root {
+      --sui-primary-accent-color: #e73e4a;
+    }
+    .adarent-brand-banner {
+      position: fixed;
+      top: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      color: #1f2937;
+      pointer-events: none;
+    }
+    .adarent-brand-banner img {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    @media (max-width: 640px) {
+      .adarent-brand-banner {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="adarent-brand-banner" aria-hidden="true">
+    <img src="https://cloud.klikada.com/image/klikada-logo-lingkaran.png" alt="Logo Adarent CMS" />
+    <span>Adarent CMS Bagus Evi Trans</span>
+  </div>
+  <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js" type="module"></script>
+</body>
+</html>

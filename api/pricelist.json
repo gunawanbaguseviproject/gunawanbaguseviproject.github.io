@@ -1,0 +1,19 @@
+---
+layout: null
+permalink: /api/pricelist.json
+---
+{
+  "company": {{ site.company | jsonify }},
+  "url": {{ site.url | jsonify }},
+  "currency": "IDR",
+  "judul": {{ site.data.pricelist.judul | jsonify }},
+  "aturan_waktu": {{ site.data.pricelist.aturan_waktu | jsonify }},
+  "ranges": {{ site.data.pricelist.ranges | jsonify }},
+  "keterangan": {{ site.data.pricelist.keterangan | jsonify }},
+  "contacts": {
+    "utama": { "nama": "Gunawan", "phone": {{ site.telephone | jsonify }}, "display": {{ site.telephone-detail | jsonify }} },
+    "cs2": { "nama": "Siti", "phone": {{ site.telephone2 | jsonify }}, "display": {{ site.telephone-detail2 | jsonify }} },
+    "cs3": { "nama": "Evi", "phone": {{ site.telephone3 | jsonify }}, "display": {{ site.telephone-detail3 | jsonify }} },
+    "cs4": { "nama": "Bagus", "phone": {{ site.telephone4 | jsonify }}, "display": {{ site.telephone-detail4 | jsonify }} }
+  }
+}

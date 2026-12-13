@@ -48,13 +48,13 @@
         "ratingValue": "5",
         "bestRating": "5",
         "worstRating": "1",
-        "ratingCount": "6",
-        "reviewCount": "6"
+        "ratingCount": "{{ site.data-client.size | plus: 1 }}",
+        "reviewCount": "{{ site.data-client.size | plus: 1 }}"
       },
       "review": [{% for item in site.data-client %}{
         "@type": "Review",
-        "name": "{{ item.nama-client }}",
-        "reviewBody": "{{ item.komentar }}",
+        "name": {{ item.nama-client | jsonify }},
+        "reviewBody": {{ item.komentar | jsonify }},
         "reviewRating": {
           "@type": "Rating",
           "ratingValue": "{{ item.rating }}",
@@ -62,7 +62,7 @@
           "worstRating": "1"
         },
         "datePublished": "{{ item.tanggal-beli }}",
-        "author": {"@type": "Person", "name": "{{ item.nama-client }}"}
+        "author": {"@type": "Person", "name": {{ item.nama-client | jsonify }}}
       },{% endfor %}{
         "@type": "Review",
         "name": "Kyoto Ashara",
@@ -264,6 +264,7 @@
                     </div>
                 </div>
             </ul>
+            {% include product-range-pricelist.html %}
             <div class="info line-clamp">
                 {{ page }}
             </div>

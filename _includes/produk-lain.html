@@ -2,7 +2,8 @@
     <h2>Armada lainnya dari {{ site.company }}</h2>
     <ul class="basic-listing-card user-reviews">
         <amp-carousel type="carousel" height="390" layout="fixed-height">
-            {% for item in site.data-product %}
+            {% assign visible_products = site.data-product | where_exp: "item", "item.hidden != true" | sort: "harga-schema" %}
+            {% for item in visible_products %}
             <li class="card card-panel">
                 <a href="{{ item.url }}">
                     <amp-img src="{{ item.image }}" width="1" height="1" alt="{{ item.nama-produk }}" title="{{ item.nama-produk }}" layout="responsive"></amp-img>

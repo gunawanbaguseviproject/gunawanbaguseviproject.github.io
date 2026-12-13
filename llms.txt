@@ -1,0 +1,40 @@
+---
+layout: null
+permalink: /llms.txt
+---
+# {{ site.company }}
+
+> Jasa Rental & Sewa Mobil Resmi Ber-PKP di Surabaya, Sidoarjo, dan seluruh Jawa Timur (pengalaman > 15 tahun).
+
+- Website: {{ site.url }}
+- Daftar Harga: {{ site.url }}/harga/
+- Syarat & Ketentuan: {{ site.url }}/syarat-dan-ketentuan/
+- Kontak Kami: {{ site.url }}/kontak-kami/
+- Alamat: {{ site.streetAddress }}, {{ site.addressLocality }}, {{ site.addressRegion }} {{ site.postalCode }}, {{ site.addressCountry }}
+- Email: {{ site.email }}
+- API JSON: {{ site.url }}/api/armada.json | {{ site.url }}/api/pricelist.json | {{ site.url }}/api/faq.json
+
+## Kontak Resmi WhatsApp
+- Utama (Gunawan): {{ site.telephone-detail }} -> https://api.whatsapp.com/send?phone={{ site.telephone }}
+- CS 2 (Siti): {{ site.telephone-detail2 }} -> https://api.whatsapp.com/send?phone={{ site.telephone2 }}
+- CS 3 (Evi): {{ site.telephone-detail3 }} -> https://api.whatsapp.com/send?phone={{ site.telephone3 }}
+- CS 4 (Bagus): {{ site.telephone-detail4 }} -> https://api.whatsapp.com/send?phone={{ site.telephone4 }}
+
+## Ketentuan Sewa
+- {{ site.data.pricelist.aturan_waktu }}
+{% for ket in site.data.pricelist.keterangan %}- {{ ket }}
+{% endfor %}
+
+## Armada Tersedia (Termurah ke Termahal)
+{% assign visible_products = site.data-product | where_exp: "item", "item.hidden != true" | sort: "harga-schema" %}{% for item in visible_products %}- **{{ item.nama-produk }}** ({{ item.nama-produk-asli }}, {{ item.tempat-duduk }} seat) — Mulai {{ item.harga }} — {{ site.url }}{{ item.url }}
+{% endfor %}
+
+## Price List Per Range Wilayah
+{% for range in site.data.pricelist.ranges %}
+### {{ range.nama }}: {{ range.wilayah }}
+{% for item in range.items %}- {{ item.kendaraan }}: {{ item.harga }}
+{% endfor %}{% endfor %}
+
+## FAQ
+{% for f in site.data.faq.items %}- **{{ f.pertanyaan }}** {{ f.jawaban }}
+{% endfor %}

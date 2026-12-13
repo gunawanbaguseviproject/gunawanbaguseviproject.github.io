@@ -1,0 +1,27 @@
+---
+layout: null
+permalink: /api/armada.json
+---
+{% assign visible_products = site.data-product | where_exp: "item", "item.hidden != true" | sort: "harga-schema" %}
+{
+  "company": {{ site.company | jsonify }},
+  "url": {{ site.url | jsonify }},
+  "total": {{ visible_products.size }},
+  "armada": [
+    {% for item in visible_products %}
+    {
+      "nama": {{ item.nama-produk | jsonify }},
+      "nama_lengkap": {{ item.nama-produk-asli | jsonify }},
+      "jenis_kendaraan": {{ item.jenis-kendaraan | jsonify }},
+      "kapasitas_penumpang": {{ item.tempat-duduk | default: 0 }},
+      "harga_tampilan": {{ item.harga | jsonify }},
+      "harga_mulai_idr": {{ item.harga-schema | default: 0 }},
+      "durasi": {{ item.ket-durasi | jsonify }},
+      "fasilitas": "{{ item.ket-fasilitas-1 }}, {{ item.ket-fasilitas-2 }}",
+      "url": "{{ site.url }}{{ item.url }}",
+      "image": "{{ site.url }}{{ item.image }}",
+      "harga_range": {{ item.harga_range | jsonify }}
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+}

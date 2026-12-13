@@ -1,11 +1,14 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html amp lang="{{ site.lang | default: 'id' }}">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  <!-- <meta http-equiv="refresh" content="60; url=/"> -->
-  <title>Page Not Found</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Page Not Found | {{ site.company }}</title>
+  <link rel="canonical" href="{{ site.url }}/404.html">
+  <script async src="https://cdn.ampproject.org/v0.js"></script>
+  {% include amp-boilerplate.html %}
+  <style amp-custom>
     body {
       margin: 0 auto;
       margin-top: 48px;
@@ -69,7 +72,7 @@
       margin-top: 48px;
       margin-bottom: 24px;
     }
-    img {
+    amp-img {
       width: 220px;
     }
     @media screen and (max-width: 616px) {

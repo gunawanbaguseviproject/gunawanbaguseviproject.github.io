@@ -1,0 +1,44 @@
+{% if page.harga_range and page.harga_range.size > 0 %}
+<section class="card cr-popular pricelist-section" id="harga-per-range">
+    <h2>Daftar Harga Sewa {{ page.nama-produk }} Per Range Wilayah</h2>
+    <div class="card-panel">
+        <div class="pricelist-notice">
+            <strong>Ketentuan Waktu Sewa:</strong> {{ site.data.pricelist.aturan_waktu | default: "Sewa mobil di tempat kami dihitung per hari / tanggal (bukan 24 jam). Start jam 06.00 – 23.00 WIB terhitung 1 hari." }}
+        </div>
+        <div class="pricelist-body">
+            <table class="pricelist-table">
+                <thead>
+                    <tr>
+                        <th>Range</th>
+                        <th>Wilayah / Kota Tujuan</th>
+                        <th>Harga Sewa</th>
+                        <th>Pesan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for r in page.harga_range %}
+                    <tr>
+                        <td><span class="pricelist-range-badge">{{ r.range }}</span></td>
+                        <td>{{ r.wilayah }}</td>
+                        <td class="pricelist-price">{{ r.harga }}</td>
+                        <td>
+                            <a class="pricelist-wa-btn" rel="noreferrer" title="Pesan {{ page.nama-produk }} ({{ r.range }})" href="https://api.whatsapp.com/send?text=Halo%20Admin%20CV.%20BAGUS%20EVI%20TRANS%2C%20saya%20ingin%20sewa%20{{ page.nama-produk | url_encode }}%20untuk%20{{ r.range | url_encode }}%20({{ r.wilayah | url_encode }})%20-%20Harga%20{{ r.harga | url_encode }}&phone={{ site.telephone }}">Pesan</a>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% if site.data.pricelist.keterangan %}
+        <div class="pricelist-notes">
+            <h3>Keterangan Pricelist</h3>
+            <ul>
+                {% for ket in site.data.pricelist.keterangan %}
+                <li>{{ ket }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endif %}
+    </div>
+</section>
+{% endif %}

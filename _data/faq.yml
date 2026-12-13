@@ -1,0 +1,13 @@
+items:
+  - pertanyaan: "Apa yang bisa kami bantu?"
+    jawaban: "Kami siap membantu Anda dalam kebutuhan sewa kendaraan untuk pelayanan VVIP/VIP, perjalanan dinas, acara pernikahan (wedding), liburan keluarga, atau acara penting lainnya dengan dukungan driver profesional dan berpengalaman."
+    kategori: "Layanan"
+  - pertanyaan: "Apakah ada layanan kontrak sewa mobil?"
+    jawaban: "Kami melayani kontrak jangka panjang untuk perusahaan swasta maupun instansi pemerintahan dengan penyediaan unit cadangan yang memadai."
+    kategori: "Kontrak"
+  - pertanyaan: "Bisakah saya menghubungi setiap waktu?"
+    jawaban: "CV. Bagus Evi Trans membuka layanan pelanggan 24 jam dengan respon cepat melalui WhatsApp maupun telepon."
+    kategori: "Kontak"
+  - pertanyaan: "Bagaimana dengan kondisi armadanya?"
+    jawaban: "Seluruh unit mobil dalam kondisi prima karena dilakukan perawatan secara berkala di bengkel resmi sesuai merek kendaraan."
+    kategori: "Armada"

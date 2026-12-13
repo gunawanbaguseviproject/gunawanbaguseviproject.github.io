@@ -1403,3 +1403,111 @@ form.search::after {
   clear: both;
   display: table;
 }
+
+
+.pricelist-notice {
+  background: #fef2f2;
+  border-left: 4px solid #e73e4a;
+  padding: 10px 14px;
+  margin-bottom: 14px;
+  font-size: 14px;
+  border-radius: 4px;
+}
+.pricelist-range-badge {
+  background: #e73e4a;
+  color: #fff;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.pricelist-body {
+  padding: 4px 0;
+  overflow-x: auto;
+}
+.pricelist-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.pricelist-table th,
+.pricelist-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+  vertical-align: middle;
+}
+.pricelist-table th {
+  background: #e2e8f0;
+  color: #0f172a;
+  font-weight: 700;
+}
+.pricelist-table tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+.pricelist-table tbody tr:nth-child(even) {
+  background-color: #f1f5f9;
+}
+.pricelist-price {
+  color: #b91c1c;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.pricelist-wa-btn {
+  display: inline-block;
+  background: #16a34a;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+@media (max-width: 600px) {
+  .pricelist-table {
+    font-size: 13px;
+  }
+  .pricelist-table th,
+  .pricelist-table td {
+    padding: 8px 6px;
+  }
+  .pricelist-price {
+    white-space: normal;
+  }
+  .pricelist-wa-btn {
+    padding: 5px 8px;
+    font-size: 11px;
+  }
+}
+.pricelist-notes {
+  margin-top: 16px;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 6px;
+  padding: 12px 16px;
+}
+.pricelist-notes h3 {
+  margin: 0 0 8px 0;
+  font-size: 15px;
+}
+.pricelist-notes ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+.post-cover amp-img > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.column-product-item amp-img > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}

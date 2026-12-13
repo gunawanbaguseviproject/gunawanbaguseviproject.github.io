@@ -93,24 +93,23 @@
             </script>
         </amp-state>
         <ul class="listing basic-listing-card">
-            <div class="row">
+            <div class="blog-grid">
                 {% for post in site.posts %}
-                <div class="column-testimoni">
+                <div class="blog-card-col">
                     <div class="card">
-                        <a href="{{ post.url }}">
-                            <amp-img src="{{ post.image }}" width="3" height="2" alt="{{ post.judul-komentar }}" title="{{ post.judul-komentar }}" layout="responsive"></amp-img>
+                        <a href="{{ post.url }}" title="{{ post.judul-post }}" class="blog-thumb">
+                            <amp-img src="{{ post.image }}" width="3" height="2" alt="{{ post.judul-post }}" title="{{ post.judul-post }}" layout="responsive"></amp-img>
                         </a>
                         <div class="card-panel">
                             <ul class="basic-listing-card user-reviews">
                                 <a class="heading" href="{{ post.url }}">{{ post.judul-post }}</a>
-                                <span class="rating-small">{{ post.kolom }}</span>
-                                <span class="gr-mrgn-l">Ditulis oleh : {{ post.nama-penulis }}</span>
-                                <span class="hint gr-mrgn-b">Tanggal terbit {{ post.date | date: "%-d %B %Y"}}</span>
+                                <div class="blog-meta">
+                                    <span class="rating-small">{{ post.kolom }}</span>
+                                    <span>{{ post.nama-penulis }}</span>
+                                </div>
+                                <span class="hint gr-mrgn-b">{{ post.date | date: "%-d %B %Y"}}</span>
                                 <p class="info line-clamp line-clamp-3">{{ post.description }}</p>
-                                <a href="{{ post.url }}" title="{{ post.judul-post }}" class="font16 text-accent">
-                                    Baca Selengkapnya </a>
-                                <p class="text-heading gr-mrgn-t"></p>
-                                <span class="hint gr-mrgn-b"></span>
+                                <a href="{{ post.url }}" title="{{ post.judul-post }}" class="font16 text-accent blog-read-more">Baca Selengkapnya</a>
                             </ul>
                         </div>
                     </div>

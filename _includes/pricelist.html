@@ -1,0 +1,52 @@
+{% if site.data.pricelist %}
+<section class="card cr-popular pricelist-section" id="pricelist">
+    <h2>{{ site.data.pricelist.judul }}</h2>
+    <div class="card-panel">
+        <div class="pricelist-notice">
+            <strong>Ketentuan Waktu Sewa:</strong> {{ site.data.pricelist.aturan_waktu }}
+        </div>
+
+        <amp-accordion animate class="pricelist-accordion">
+            {% for range in site.data.pricelist.ranges %}
+            <section{% if range.expanded %} expanded{% endif %}>
+                <h3 class="pricelist-header">
+                    <span class="pricelist-range-badge">{{ range.nama }}</span>
+                    <span class="pricelist-wilayah">{{ range.wilayah }}</span>
+                </h3>
+                <div class="pricelist-body">
+                    <table class="pricelist-table">
+                        <thead>
+                            <tr>
+                                <th>Kendaraan</th>
+                                <th>Harga Sewa</th>
+                                <th>Pesan</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for item in range.items %}
+                            <tr>
+                                <td><strong>{{ item.kendaraan }}</strong></td>
+                                <td class="pricelist-price">{{ item.harga }}</td>
+                                <td class="pricelist-action">
+                                    <a class="pricelist-wa-btn" rel="noreferrer" title="Pesan {{ item.kendaraan }} ({{ range.nama }})" href="https://api.whatsapp.com/send?text=Halo%20Admin%20CV.%20BAGUS%20EVI%20TRANS%2C%20saya%20ingin%20sewa%20{{ item.kendaraan | url_encode }}%20untuk%20{{ range.nama | url_encode }}%20({{ range.wilayah | url_encode }})%20-%20Harga%20{{ item.harga | url_encode }}&phone={{ site.telephone }}">Pesan</a>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            {% endfor %}
+        </amp-accordion>
+
+        <div class="pricelist-notes">
+            <h3>Keterangan Pricelist</h3>
+            <ul>
+                {% for ket in site.data.pricelist.keterangan %}
+                <li>{{ ket }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+    </div>
+</section>
+{% endif %}

@@ -9,9 +9,11 @@
         <li><a href="/syarat-dan-ketentuan/" title="S&K">S&K</a>
         </li>
         <br>
-        <li>{{ site.copyright }} </li>
+        {% assign start_year = site.copyright_start_year | default: 2021 | append: '' %}
+        {% assign current_year = 'now' | date: '%Y' %}
+        <li>&copy; Copyright {{ start_year }}{% if current_year != start_year %}-{{ current_year }}{% endif %} {{ site.copyright | remove: '© Copyright ' }}</li>
         <li>
-            <a href="https://klikada.com">Design and Maintenance by <amp-img title="klikada.com" alt="klikada.com" height="12" width="100" layout="fixed" src="/images/klikada-panjang.svg"></amp-img></a>
+            <a href="https://klikada.com">Design and Maintenance by <amp-img title="klikada.com" alt="klikada.com" height="16" width="103" layout="fixed" src="https://cloud.klikada.com/image/klikada.com-logo.png"></amp-img></a>
             <a class="dmca-badge" href="//www.dmca.com/Protection/Status.aspx?ID={{ site.DMCA }}" title="DMCA.com Protection Status"><amp-img alt="DMCA.com Protection Status" title="DMCA.com Protection Status" height="20" width="100" layout="fixed" src="https://images.dmca.com/Badges/dmca-badge-w100-5x1-01.png?ID={{ site.DMCA }}" /></amp-img></a>
         </li>
     </ul>

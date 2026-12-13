@@ -3,7 +3,8 @@
     <br>
     <ul class="basic-listing-card user-reviews">
         <amp-carousel type="carousel" height="266" controls>
-            {% for item in site.data-client %}
+            {% assign sorted_reviews = site.data-client | sort: 'tanggal-beli' | reverse %}
+            {% for item in sorted_reviews %}
             <li class="card card-panel">
                 <a class="heading" href="{{ item.url }}">{{ item.judul-komentar }}</a>
                 <span class="rating-small"><amp-img src="/images/star-white.svg" width="10px" height="10px" alt="Review di Google&trade;" title="Hasil Review di Google&trade;" layout="fixed"></amp-img> {{ item.rating }}</span>

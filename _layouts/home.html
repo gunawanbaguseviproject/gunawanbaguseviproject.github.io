@@ -84,55 +84,56 @@
                 <h2>Bagaimana cara pesan di {{ site.company }}</h2>
                 <ul class="grid-3 clearfix car">
                     <li class="car">
-                        <a href="/harga/" role="button" tabindex="0" id="new-truk" title="Pilih Mobil" class="card-icon"><amp-img src="/images/car.svg" width="38px" height="38px" alt="Pilih Mobil" title="Pilih Mobil" layout="fixed"></amp-img>
+                        <a href="/harga/" role="button" tabindex="0" title="Pilih Mobil" class="card-icon"><amp-img src="/images/car.svg" width="38px" height="38px" alt="Pilih Mobil" title="Pilih Mobil" layout="fixed"></amp-img>
                             <span class="truncate block">Pilih Mobil</span>
                         </a>
                     </li>
                     <li>
-                        <a href="tel:+{{ site.telephone }}" rel="noreferrer" role="button" tabindex="0" id="new-truk" title="Telepon Kami" class="card-icon"><amp-img src="/images/phone.svg" width="38px" height="38px" alt="Telepon Kami" title="Telepon Kami" layout="fixed"></amp-img>
+                        <a href="tel:+{{ site.telephone }}" rel="noreferrer" role="button" tabindex="0" title="Telepon Kami" class="card-icon"><amp-img src="/images/phone.svg" width="38px" height="38px" alt="Telepon Kami" title="Telepon Kami" layout="fixed"></amp-img>
                             <span class="truncate block">Telepon Kami</span>
                         </a>
                     </li>
                     <li>
-                        <a href="https://api.whatsapp.com/send?text=Hallo%20CS%20{{ site.company }}%0ANama%20%3A%0AAlamat%20%3A&phone={{ site.telephone }}" rel="noreferrer" role="button" tabindex="0" id="new-truk" title="WA&trade; Kami" class="card-icon"><amp-img src="/images/whatsapp.svg" width="38px" height="38px" alt="WA&trade; Kami" title="WA&trade; Kami" layout="fixed"></amp-img>
+                        <a href="https://api.whatsapp.com/send?text=Hallo%20CS%20{{ site.company }}%0ANama%20%3A%0AAlamat%20%3A&phone={{ site.telephone }}" rel="noreferrer" role="button" tabindex="0" title="WA&trade; Kami" class="card-icon"><amp-img src="/images/whatsapp.svg" width="38px" height="38px" alt="WA&trade; Kami" title="WA&trade; Kami" layout="fixed"></amp-img>
                             <span class="truncate block">WA&trade; Kami</span>
                         </a>
                     </li>
                     <li>
-                        <a role="button" tabindex="0" id="new-truk" title="Transaksi / DP" class="card-icon"><amp-img src="/images/pay.svg" width="38px" height="38px" alt="Transaksi / DP" title="Transaksi / DP" layout="fixed"></amp-img>
+                        <a role="button" tabindex="0" title="Transaksi / DP" class="card-icon"><amp-img src="/images/pay.svg" width="38px" height="38px" alt="Transaksi / DP" title="Transaksi / DP" layout="fixed"></amp-img>
                             <span class="truncate block">Transaksi / DP</span>
                         </a>
                     </li>
                     <li>
-                        <a role="button" tabindex="0" id="new-truk" title="Jemput / Antar" class="card-icon"><amp-img src="/images/antar-mobil.svg" width="38px" height="38px" alt="Jemput / Antar" title="Jemput / Antar" layout="fixed"></amp-img>
+                        <a role="button" tabindex="0" title="Jemput / Antar" class="card-icon"><amp-img src="/images/antar-mobil.svg" width="38px" height="38px" alt="Jemput / Antar" title="Jemput / Antar" layout="fixed"></amp-img>
                             <span class="truncate block">Jemput / Antar</span>
                         </a>
                     </li>
                     <li>
-                        <a href="https://search.google.com/local/writereview?placeid={{ site.place_id }}" rel="noreferrer" role="button" tabindex="0" id="new-truk" title="Jemput / Antar" class="card-icon"><amp-img src="/images/star.svg" width="38px" height="38px" alt="Review di Google&trade;" title="Review di Google&trade;" layout="fixed"></amp-img>
+                        <a href="https://search.google.com/local/writereview?placeid={{ site.place_id }}" rel="noreferrer" role="button" tabindex="0" title="Review di Google&trade;" class="card-icon"><amp-img src="/images/star.svg" width="38px" height="38px" alt="Review di Google&trade;" title="Review di Google&trade;" layout="fixed"></amp-img>
                             <span class="truncate block">Review di Google&trade;</span>
                         </a>
                     </li>
                 </ul>
             </section>
-            <div class="row">
-                {% for item in site.data-product %}
-                <div class="column">
+            <div class="product-grid">
+                {% assign visible_products = site.data-product | where_exp: "item", "item.hidden != true" | sort: "harga-schema" %}
+                {% for item in visible_products %}
+                <div class="product-card-col">
                     <div class="card">
                         <a href="{{ item.url }}">
-                            <div>
-                                <amp-img src="{{ item.image }}" width="1" height="1" alt="{{ item.nama-produk }} " title="{{ item.nama-produk }} " layout="responsive"></amp-img>
+                            <div class="product-thumb">
+                                <amp-img src="{{ item.image }}" width="1" height="1" alt="{{ item.nama-produk }}" title="{{ item.nama-produk }}" layout="responsive"></amp-img>
                             </div>
                         </a>
                         <div class="card-panel">
                             <a class="card-link" href="{{ item.url }}" title="{{ item.nama-produk }}">{{ item.nama-produk }}</a>
-                            <ul>
+                            <ul class="product-specs">
                                 <li>{{ item.durasi }} : {{ item.ket-durasi }}</li>
                                 <li>{{ item.fasilitas }} : {{ item.ket-fasilitas-1 }} {{ item.ket-fasilitas-2 }}</li>
                                 <li>{{ item.rute }} : {{ item.ket-rute }}, {{ item.ex-rute }}</li>
                             </ul>
                             <a href="{{ item.url }}" title="Selengkapnya..."><b>Selengkapnya...</b></a>
-                            <a class="card-link" href="{{ item.url }}" title="{{ item.harga }}">{{ item.harga }}</a>
+                            <a class="card-link product-price" href="{{ item.url }}" title="{{ item.harga }}">{{ item.harga }}</a>
                         </div>
                         <div class="card-link">
                             <a class="beli-sekarang" title="Pesan Sekarang dengan Whatsapp&trade;" href="https://api.whatsapp.com/send?text=CV.%20BAGUS%20EVI%20TRANS%0Ahttps://maps.app.goo.gl/oL3kvNSHnMPGTTrC9%0A%0A✅%20Nama%20Penyewa%20:%0A✅%20No%20HP%20:%0A✅%20Jenis%20kendaraan%20:%20{{ item.nama-produk }}%0A✅%20Tanggal%20Sewa%20:%0A✅%20Rute/Tujuan%20:%0A✅%20Jam%20:%0A✅%20Alamat%20Penjemputan%20:%0A✅%20Mohon%20transfer%20DP%20seikhlasnya%20di%20Rek%20325%200856%20015,%20BCA,%20An.%20Gunawan%0A%0ATerima%20kasih%20&phone={{ site.telephone }}" rel="noreferrer"><amp-img src="/images/whatsapp.svg" width="15px" height="15px" alt="Pesan Sekarang dengan Whatsapp&trade;" title="Pesan Sekarang dengan Whatsapp&trade;" layout="fixed"></amp-img> Pesan Sekarang</a>
@@ -141,37 +142,42 @@
                 </div>
                 {% endfor %}
             </div>
+            {% include pricelist.html %}
             <div class="card cr-popular" id="artikel-home">
                 <div class="card-panel">
-                    {{ content }}
+                    {{ content | markdownify }}
                 </div>
             </div>
             <!--Berita Terbaru-->
-            <li class="card cr-popular ">
+            <li class="card cr-popular">
                 <h2>Blog</h2>
-                <ul>
-                    <amp-carousel height="360" type="carousel" controls>
-                        {% for post in site.posts %}
-                        <li class="card">
-                            <a href="{{ post.url }}" title="{{ post.judul-post }}">
+                <div class="blog-grid">
+                    {% for post in site.posts %}
+                    <div class="blog-card-col">
+                        <div class="card">
+                            <a href="{{ post.url }}" title="{{ post.judul-post }}" class="blog-thumb">
                                 <amp-img src="{{ post.image }}" width="3" height="2" alt="{{ post.judul-post }}" title="{{ post.judul-post }}" layout="responsive"></amp-img>
                             </a>
                             <div class="card-panel">
                                 <ul class="basic-listing-card user-reviews">
-                                    <a class="heading" href="{{ post.url }}" title="{{ post.judul-post }}">{{ post.judul-post }}</a>
-                                    <span class="rating-small">{{ post.kolom }}</span>
-                                    <span class="gr-mrgn-l">{{ post.date | date: "%-d %B %Y"}}</span>
-                                    <p class="text-heading gr-mrgn-t"></p>
-                                    <span class="hint gr-mrgn-b"></span>
+                                    <a class="heading" href="{{ post.url }}">{{ post.judul-post }}</a>
+                                    <div class="blog-meta">
+                                        <span class="rating-small">{{ post.kolom }}</span>
+                                        <span>{{ post.nama-penulis }}</span>
+                                    </div>
+                                    <span class="hint gr-mrgn-b">{{ post.date | date: "%-d %B %Y"}}</span>
+                                    <p class="info line-clamp line-clamp-3">{{ post.description }}</p>
+                                    <a href="{{ post.url }}" title="{{ post.judul-post }}" class="font16 text-accent blog-read-more">Baca Selengkapnya</a>
                                 </ul>
                             </div>
-                        </li>
-                        {% endfor %}
-                    </amp-carousel>
-                </ul>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
                 <a class="cta-arrow" href="/blog/" title="Lihat Semua Blog / Berita Terbaru">Lihat Semua Blog / Berita Terbaru</a>
             </li>
             <!--Popular Car Section HTML end-->
+            {% include home-sections.html %}
             <amp-state id="brandsIcon">
                 <script type="application/json">
                 {

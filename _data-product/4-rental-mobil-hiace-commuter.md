@@ -1,29 +1,51 @@
 ---
 language: id
 layout: product-item
-image: /images/rental-mobil-hiace.png
+hidden: false
+image: /images/rental-mobil-hiace.webp
 permalink: /rental-mobil-hiace-commuter/
-title: Rental Mobil HiAce
-keyword: sewa mobil surabaya, sewa mobil surabaya murah, rental mobil surabaya, rental mobil surabaya murah, bagusevitrans, CV. Bagus Evi Trans, bagusevitrans.com, sewa mobil di surabaya, rental mobil di surabaya
-description: CV. Bagus Evi Trans Melayani Rental Toyota HiAce di Surabaya paling Murah dan terpercaya di Jawa timur Hubungi kami Call/WA di 081357754513
+title: Rental Mobil HiAce Commuter
+keyword: sewa hiace commuter surabaya, rental hiace commuter sidoarjo, harga sewa toyota hiace commuter, sewa mobil mini bus surabaya, CV. Bagus Evi Trans
+description: Sewa Toyota HiAce Commuter di Surabaya & Sidoarjo bersama CV. Bagus Evi Trans (resmi PKP), kapasitas 13 penumpang mulai Rp. 1.200.000,- per hari termasuk driver & BBM. Hubungi 0813-5775-4513.
 nama-produk: HiAce Commuter
 sku: TOYOTA-HIACE-13-HTM-007
 gtin8: 600720201231
-priceValidUntil: 20201231 
-harga-schema: 1100000
-nama-produk-asli: Toyota HiAce
+priceValidUntil: 20261231
+harga-schema: 1200000
+nama-produk-asli: Toyota HiAce Commuter
 jenis-kendaraan: Mini Bus
 tempat-duduk: 13
-harga: Rp. 1.100.000,-
+harga: Rp. 1.200.000,-
 durasi: Durasi
-ket-durasi: Per 12 Jam
+ket-durasi: Per Hari (06.00 - 23.00 WIB)
 fasilitas: Fasilitas
 ket-fasilitas-1: Mobil, Driver
 ket-fasilitas-2: BBM
 rute: Rute
-ket-rute: Pemakaian dalam kota
-ex-rute: Pemakaian luar kota harga call
-artikel: Kami dengan bangga menyediakan Rental Mobil HiAce di Surabaya dengan tujuan supaya produk yang kami sediakan dapat memenuhi kebutuhan Anda, dan kami adalah pioner Sewa Mobil HiAce di Surabaya yang menggunakan teknologi online serta dalam hal pelayanan kepada pelanggan.
+ket-rute: Surabaya, Sidoarjo
+ex-rute: Luar kota mulai Rp 1.300.000/hari
+artikel: CV. Bagus Evi Trans menyediakan layanan rental Toyota HiAce Commuter di Surabaya, Sidoarjo, dan seluruh Jawa Timur dengan armada bersih terawat, driver profesional, serta tarif transparan per range wilayah.
+harga_range:
+  - range: "Range 1"
+    wilayah: "Surabaya, Sidoarjo"
+    harga: "Rp 1.200.000"
+  - range: "Range 2"
+    wilayah: "Gresik, Mojokerto, Bangkalan, Lamongan, Jombang, Sampang, Pasuruan"
+    harga: "Rp 1.300.000"
+  - range: "Range 3"
+    wilayah: "Malang Kota, Batu, Probolinggo, Nganjuk, Bojonegoro, Kediri, Tuban, Pamekasan"
+    harga: "Rp 1.400.000"
+  - range: "Range 4"
+    wilayah: "Madiun, Malang Kab, Lumajang, Tulungagung"
+    harga: "Rp 1.500.000"
+  - range: "Range 5"
+    wilayah: "Jember, Situbondo, Bondowoso, Blitar, Trenggalek, Magetan, Ngawi, Ponorogo, Sumenep"
+    harga: "Rp 1.600.000"
+  - range: "Range 6"
+    wilayah: "Pacitan, Banyuwangi (Minimal Sewa 2 Hari)"
+    harga: "Rp 1.650.000 / hari (x 2 hari)"
 ---
-Rental Mobil HiAce adalah Produk yang kami sediakan untuk membantu memenuhi kebutuhan perjalanan Anda.<br>Update terkait informasi dan harga tentang Rental Mobil HiAce bisa di dapat dengan klik tombol whatsapp di sebelah pojok kanan bawah, atau dengan klik tombol telephone di pojok kiri bawah apabila anda membuka ini melalui telephone selular, dan apabila merasa infromasi yang Anda dapatkan kurang memenuhi keinginan Anda Silakan hubungi kami untuk memastikan kebutuhan Anda dapat kami penuhi. Kami dengan bangga dan sepenuh hati menyediakan Rental Mobil HiAce di Surabaya dengan tujuan supaya produk yang kami sediakan dapat memenuhi kebutuhan Anda, dan itulah yang membuat kami menjadi pioner Sewa Mobil HiAce di Surabaya dalam hal pelayanan kepada pelanggan.<br>
-Dan caranya cukup mudah <a href="https://web.whatsapp.com/send?phone=6281357754513&text=Hallo,%20CS%20bagusevitrans.com">Klik di sini untuk menghubungi via Whatsapp,</a> atau lihat pilihan narahubung lainnya <a href="/kontak-kami/">di laman Hubungi Kami.</a>
+
+**Rental Toyota HiAce Commuter** adalah pilihan ideal untuk perjalanan keluarga, tamu bisnis, maupun acara khusus di Surabaya, Sidoarjo, dan luar kota Jawa Timur. Setiap unit dirawat secara berkala di bengkel resmi dan dilengkapi driver berpengalaman serta ramah.
+
+Perhitungan sewa berlaku per hari/tanggal (start pukul 06.00 – 23.00 WIB) dan sudah termasuk BBM serta driver. Untuk pemesanan cepat, klik tombol **Pesan** pada tabel range tujuan di bawah, hubungi [WhatsApp resmi kami](https://api.whatsapp.com/send?phone=6281357754513&text=Halo%20Admin%20CV.%20Bagus%20Evi%20Trans%2C%20saya%20ingin%20tanya%20sewa%20HiAce%20Commuter), atau lihat [Syarat & Ketentuan](/syarat-dan-ketentuan/) serta [Daftar Harga Sewa Lengkap](/harga/).

@@ -1,29 +1,51 @@
 ---
 language: id
 layout: product-item
-image: /images/rental-mobil-innova-reborn.png
+hidden: false
+image: /images/rental-mobil-innova-reborn.webp
 permalink: /rental-mobil-innova-reborn/
 title: Rental Mobil Innova Reborn
-keyword: sewa mobil surabaya, sewa mobil surabaya murah, rental mobil surabaya, rental mobil surabaya murah, bagusevitrans, CV. Bagus Evi Trans, bagusevitrans.com, sewa mobil di surabaya, rental mobil di surabaya
-description: CV. Bagus Evi Trans Melayani Rental Toyota Innova Reborn paling Murah dan terpercaya di Jawa timur Hubungi kami Call/WA di 081357754513
+keyword: sewa innova reborn surabaya, rental innova reborn sidoarjo, harga sewa toyota innova reborn facelift, sewa mobil compact mpv surabaya, CV. Bagus Evi Trans
+description: Sewa Toyota Innova Reborn Facelift di Surabaya & Sidoarjo bersama CV. Bagus Evi Trans (resmi PKP), kapasitas 6 penumpang mulai Rp. 850.000,- per hari termasuk driver & BBM. Hubungi 0813-5775-4513.
 nama-produk: Innova Reborn
 sku: TOYOTA-INNOVARB-6-HTM-005
 gtin8: 600520201231
-priceValidUntil: 20201231 
-harga-schema: 750000
-nama-produk-asli: Toyota Innova Reborn
+priceValidUntil: 20261231
+harga-schema: 850000
+nama-produk-asli: Toyota Innova Reborn Facelift
 jenis-kendaraan: Compact MPV
 tempat-duduk: 6
-harga: Rp. 750.000,-
+harga: Rp. 850.000,-
 durasi: Durasi
-ket-durasi: Per 12 Jam
+ket-durasi: Per Hari (06.00 - 23.00 WIB)
 fasilitas: Fasilitas
 ket-fasilitas-1: Mobil, Driver
 ket-fasilitas-2: BBM
 rute: Rute
-ket-rute: Pemakaian dalam kota
-ex-rute: Pemakaian luar kota harga call
-artikel: Kami dengan bangga menyediakan Rental Mobil Innova Reborn di Surabaya dengan tujuan supaya produk yang kami sediakan dapat memenuhi kebutuhan Anda, dan kami adalah pioner Sewa Mobil Innova Reborn di Surabaya yang menggunakan teknologi online serta dalam hal pelayanan kepada pelanggan.
+ket-rute: Surabaya, Sidoarjo
+ex-rute: Luar kota mulai Rp 900.000/hari
+artikel: CV. Bagus Evi Trans menyediakan layanan rental Toyota Innova Reborn Facelift di Surabaya, Sidoarjo, dan seluruh Jawa Timur dengan armada bersih terawat, driver profesional, serta tarif transparan per range wilayah.
+harga_range:
+  - range: "Range 1"
+    wilayah: "Surabaya, Sidoarjo"
+    harga: "Rp 850.000"
+  - range: "Range 2"
+    wilayah: "Gresik, Mojokerto, Bangkalan, Lamongan, Jombang, Sampang, Pasuruan"
+    harga: "Rp 900.000"
+  - range: "Range 3"
+    wilayah: "Malang Kota, Batu, Probolinggo, Nganjuk, Bojonegoro, Kediri, Tuban, Pamekasan"
+    harga: "Rp 950.000"
+  - range: "Range 4"
+    wilayah: "Madiun, Malang Kab, Lumajang, Tulungagung"
+    harga: "Rp 1.000.000"
+  - range: "Range 5"
+    wilayah: "Jember, Situbondo, Bondowoso, Blitar, Trenggalek, Magetan, Ngawi, Ponorogo, Sumenep"
+    harga: "Rp 1.050.000"
+  - range: "Range 6"
+    wilayah: "Pacitan, Banyuwangi (Minimal Sewa 2 Hari)"
+    harga: "Rp 1.050.000 / hari (x 2 hari)"
 ---
-Rental Mobil Innova Reborn adalah Produk yang kami sediakan untuk membantu memenuhi kebutuhan perjalanan Anda.<br>Update terkait informasi dan harga tentang Rental Mobil Innova Reborn bisa di dapat dengan klik tombol whatsapp di sebelah pojok kanan bawah, atau dengan klik tombol telephone di pojok kiri bawah apabila anda membuka ini melalui telephone selular, dan apabila merasa infromasi yang Anda dapatkan kurang memenuhi keinginan Anda Silakan hubungi kami untuk memastikan kebutuhan Anda dapat kami penuhi. Kami dengan bangga dan sepenuh hati menyediakan Rental Mobil Innova Reborn di Surabaya dengan tujuan supaya produk yang kami sediakan dapat memenuhi kebutuhan Anda, dan itulah yang membuat kami menjadi pioner Sewa Mobil Innova Reborn di Surabaya dalam hal pelayanan kepada pelanggan.<br>
-Dan caranya cukup mudah <a href="https://web.whatsapp.com/send?phone=6281357754513&text=Hallo,%20CS%20bagusevitrans.com">Klik di sini untuk menghubungi via Whatsapp,</a> atau lihat pilihan narahubung lainnya <a href="/kontak-kami/">di laman Hubungi Kami.</a>
+
+**Rental Toyota Innova Reborn Facelift** adalah pilihan ideal untuk perjalanan keluarga, tamu bisnis, maupun acara khusus di Surabaya, Sidoarjo, dan luar kota Jawa Timur. Setiap unit dirawat secara berkala di bengkel resmi dan dilengkapi driver berpengalaman serta ramah.
+
+Perhitungan sewa berlaku per hari/tanggal (start pukul 06.00 – 23.00 WIB) dan sudah termasuk BBM serta driver. Untuk pemesanan cepat, klik tombol **Pesan** pada tabel range tujuan di bawah, hubungi [WhatsApp resmi kami](https://api.whatsapp.com/send?phone=6281357754513&text=Halo%20Admin%20CV.%20Bagus%20Evi%20Trans%2C%20saya%20ingin%20tanya%20sewa%20Innova%20Reborn), atau lihat [Syarat & Ketentuan](/syarat-dan-ketentuan/) serta [Daftar Harga Sewa Lengkap](/harga/).

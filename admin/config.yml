@@ -1,0 +1,336 @@
+backend:
+  name: github
+  repo: gunawanbaguseviproject/gunawanbaguseviproject.github.io
+  branch: main
+
+local_backend: true
+
+site_url: https://bagusevitrans.com
+display_url: https://bagusevitrans.com
+logo_url: https://cloud.klikada.com/image/klikada-logo-lingkaran.png
+
+locale: id
+media_folder: images
+public_folder: /images
+
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: "-"
+
+collections:
+  - name: settings
+    label: Pengaturan Website
+    files:
+      - name: site_config
+        label: Pengaturan Umum, Logo, Kontak & Sosmed
+        file: _config.yml
+        fields:
+          - { label: "Nama Perusahaan / Website", name: "company", widget: "string" }
+          - { label: "URL Website Utama", name: "url", widget: "string" }
+          - { label: "Site URL (OpenGraph)", name: "siteurl", widget: "string" }
+          - { label: "Creator / Author", name: "creator", widget: "string" }
+          - { label: "Bahasa (lang)", name: "lang", widget: "string", default: "id" }
+          - { label: "Locale", name: "locale", widget: "string", default: "id_ID" }
+          - { label: "Warna Tema (Hex tanpa #)", name: "themecolor", widget: "string", default: "e73e4a" }
+          - { label: "Logo Utama Website", name: "logo", widget: "image" }
+          - { label: "Alt Text Logo", name: "alt-logo", widget: "string" }
+          - { label: "Favicon / Icon", name: "icon", widget: "image" }
+          - { label: "Tahun Mulai Deploy (Copyright)", name: "copyright_start_year", widget: "number", default: 2021, value_type: "int" }
+          - { label: "Teks Copyright", name: "copyright", widget: "text" }
+          - { label: "Email", name: "email", widget: "string" }
+          - { label: "Alamat Jalan", name: "streetAddress", widget: "string" }
+          - { label: "PO Box", name: "postOfficeBoxNumber", widget: "string", required: false }
+          - { label: "Kota / Kabupaten", name: "addressLocality", widget: "string" }
+          - { label: "Provinsi", name: "addressRegion", widget: "string" }
+          - { label: "Kode Pos", name: "postalCode", widget: "string" }
+          - { label: "Negara", name: "addressCountry", widget: "string" }
+          - { label: "Telepon Kantor (Format 62...)", name: "telephone-kantor", widget: "string", required: false }
+          - { label: "Telepon Kantor (Tampilan)", name: "telephone-detail-kantor", widget: "string", required: false }
+          - { label: "Telepon Utama / WA (Format 62...)", name: "telephone", widget: "string" }
+          - { label: "Telepon Utama (Tampilan)", name: "telephone-detail", widget: "string" }
+          - { label: "Telepon 2 (Format 62...)", name: "telephone2", widget: "string", required: false }
+          - { label: "Telepon 2 (Tampilan)", name: "telephone-detail2", widget: "string", required: false }
+          - { label: "Telepon 3 (Format 62...)", name: "telephone3", widget: "string", required: false }
+          - { label: "Telepon 3 (Tampilan)", name: "telephone-detail3", widget: "string", required: false }
+          - { label: "Telepon 4 (Format 62...)", name: "telephone4", widget: "string", required: false }
+          - { label: "Telepon 4 (Tampilan)", name: "telephone-detail4", widget: "string", required: false }
+          - { label: "Link WhatsApp Float Desktop", name: "whatsapp-float-desktop", widget: "string" }
+          - { label: "Link WhatsApp Float Mobile", name: "whatsapp-float-phone", widget: "string" }
+          - { label: "Link WhatsApp API Order", name: "whatsapp-api", widget: "text" }
+          - { label: "Link Download APK", name: "apk", widget: "string", required: false }
+          - { label: "Facebook URL", name: "facebook", widget: "string", required: false }
+          - { label: "Instagram URL", name: "instagram", widget: "string", required: false }
+          - { label: "Twitter URL", name: "twitter", widget: "string", required: false }
+          - { label: "YouTube URL", name: "youtube", widget: "string", required: false }
+          - { label: "Google Analytics ID", name: "id_pelacakan_ga", widget: "string", required: false }
+          - { label: "Facebook App ID", name: "fb_app_id", widget: "string", required: false }
+          - { label: "DMCA Protection ID", name: "DMCA", widget: "string", required: false }
+          - { label: "Google Place ID", name: "place_id", widget: "string", required: false }
+          - { label: "Google My Business URL", name: "google-my-bussiness", widget: "string", required: false }
+
+  - name: pages
+    label: Halaman Website
+    files:
+      - name: home
+        label: Beranda (Home)
+        file: index.html
+        fields:
+          - { label: "Bahasa", name: "language", widget: "string", default: "id" }
+          - { label: "Layout", name: "layout", widget: "hidden", default: "home" }
+          - { label: "Judul Halaman", name: "title", widget: "string" }
+          - { label: "Meta Description", name: "description", widget: "text" }
+          - { label: "Meta Keywords", name: "keyword", widget: "text" }
+          - { label: "Gambar Utama", name: "image", widget: "image" }
+          - { label: "Info Singkat Beranda", name: "info", widget: "text" }
+          - { label: "Konten Artikel Beranda (HTML/Markdown)", name: "body", widget: "markdown" }
+
+      - name: harga
+        label: Halaman Harga Sewa
+        file: harga.html
+        fields:
+          - { label: "Bahasa", name: "language", widget: "string", default: "id" }
+          - { label: "Layout", name: "layout", widget: "hidden", default: "product" }
+          - { label: "Judul Halaman", name: "title", widget: "string" }
+          - { label: "Meta Description", name: "description", widget: "text" }
+          - { label: "Meta Keywords", name: "keyword", widget: "text" }
+          - { label: "Gambar Header", name: "image", widget: "image" }
+          - { label: "Info Halaman Harga", name: "info", widget: "text" }
+
+      - name: testimoni_page
+        label: Halaman Testimoni
+        file: testimoni.html
+        fields:
+          - { label: "Bahasa", name: "language", widget: "string", default: "id" }
+          - { label: "Layout", name: "layout", widget: "hidden", default: "testimoni" }
+          - { label: "Judul Halaman", name: "title", widget: "string" }
+          - { label: "Meta Description", name: "description", widget: "text" }
+          - { label: "Deskripsi Panjang", name: "description-panjang", widget: "text" }
+          - { label: "Meta Keywords", name: "keyword", widget: "text" }
+          - { label: "Gambar Header", name: "image", widget: "image" }
+
+      - name: blog_page
+        label: Halaman Blog
+        file: blog.html
+        fields:
+          - { label: "Bahasa", name: "language", widget: "string", default: "id" }
+          - { label: "Layout", name: "layout", widget: "hidden", default: "blog" }
+          - { label: "Judul Halaman", name: "title", widget: "string" }
+          - { label: "Meta Description", name: "description", widget: "text" }
+          - { label: "Deskripsi Panjang", name: "description-panjang", widget: "text" }
+          - { label: "Meta Keywords", name: "keyword", widget: "text" }
+          - { label: "Gambar Header", name: "image", widget: "image" }
+
+      - name: tentang_kami
+        label: Halaman Tentang Kami
+        file: tentang-kami.html
+        fields:
+          - { label: "Bahasa", name: "language", widget: "string", default: "id" }
+          - { label: "Layout", name: "layout", widget: "hidden", default: "tentang-kami" }
+          - { label: "Judul Halaman", name: "title", widget: "string" }
+          - { label: "Meta Description", name: "description", widget: "text" }
+          - { label: "Meta Keywords", name: "keyword", widget: "text" }
+          - { label: "Gambar Utama", name: "image", widget: "image" }
+          - { label: "Konten Tentang Kami", name: "body", widget: "markdown" }
+
+      - name: kontak_kami
+        label: Halaman Kontak Kami
+        file: kontak-kami.html
+        fields:
+          - { label: "Bahasa", name: "language", widget: "string", default: "id" }
+          - { label: "Layout", name: "layout", widget: "hidden", default: "hubungi-kami" }
+          - { label: "Judul Halaman", name: "title", widget: "string" }
+          - { label: "Meta Description", name: "description", widget: "text" }
+          - { label: "Meta Keywords", name: "keyword", widget: "text" }
+          - { label: "Gambar Utama", name: "image", widget: "image" }
+
+      - name: kebijakan_privasi
+        label: Halaman Kebijakan & Privasi
+        file: kebijakan-privasi.html
+        fields:
+          - { label: "Bahasa", name: "language", widget: "string", default: "id" }
+          - { label: "Layout", name: "layout", widget: "hidden", default: "TOS" }
+          - { label: "Judul Halaman", name: "title", widget: "string" }
+          - { label: "Meta Description", name: "description", widget: "text" }
+          - { label: "Meta Keywords", name: "keyword", widget: "text" }
+          - { label: "Gambar Header", name: "image", widget: "image" }
+          - { label: "Konten Kebijakan & Privasi", name: "body", widget: "markdown" }
+
+      - name: syarat_ketentuan
+        label: Halaman Syarat & Ketentuan
+        file: syarat-dan-ketentuan.html
+        fields:
+          - { label: "Bahasa", name: "language", widget: "string", default: "id" }
+          - { label: "Layout", name: "layout", widget: "hidden", default: "TOS" }
+          - { label: "Judul Halaman", name: "title", widget: "string" }
+          - { label: "Meta Description", name: "description", widget: "text" }
+          - { label: "Meta Keywords", name: "keyword", widget: "text" }
+          - { label: "Gambar Header", name: "image", widget: "image" }
+          - { label: "Konten Syarat & Ketentuan", name: "body", widget: "markdown" }
+
+      - name: not_found
+        label: Halaman 404
+        file: 404.html
+        fields:
+          - { label: "Layout", name: "layout", widget: "hidden", default: "nyasar" }
+          - { label: "Permalink", name: "permalink", widget: "hidden", default: "/404.html" }
+          - { label: "Konten Halaman 404", name: "body", widget: "markdown" }
+
+  - name: data_product
+    label: Produk / Armada Mobil
+    folder: _data-product
+    create: true
+    slug: "{{slug}}"
+    identifier_field: nama-produk
+    sortable_fields: ['hidden', 'harga-schema', 'nama-produk']
+    view_filters:
+      - label: "Produk Tampil (Aktif)"
+        field: "hidden"
+        pattern: false
+      - label: "Produk Disembunyikan (Hidden)"
+        field: "hidden"
+        pattern: true
+    fields:
+      - { label: "Sembunyikan Produk (Hidden)", name: "hidden", widget: "boolean", default: false }
+      - { label: "Bahasa", name: "language", widget: "string", default: "id" }
+      - { label: "Layout", name: "layout", widget: "hidden", default: "product-item" }
+      - { label: "Judul Halaman (SEO)", name: "title", widget: "string" }
+      - { label: "Nama Produk Singkat", name: "nama-produk", widget: "string" }
+      - { label: "Nama Lengkap Kendaraan (Brand)", name: "nama-produk-asli", widget: "string" }
+      - { label: "Permalink", name: "permalink", widget: "string", hint: "Contoh: /rental-mobil-avanza/" }
+      - { label: "Gambar Armada", name: "image", widget: "image" }
+      - { label: "Jenis Kendaraan", name: "jenis-kendaraan", widget: "string", hint: "Contoh: Mini MPV, SUV, Minibus" }
+      - { label: "Jumlah Tempat Duduk", name: "tempat-duduk", widget: "number", value_type: "int" }
+      - { label: "Harga Tampilan", name: "harga", widget: "string", hint: "Contoh: Rp. 650.000,-" }
+      - { label: "Harga Angka (Schema SEO)", name: "harga-schema", widget: "number", value_type: "int" }
+      - { label: "Label Durasi", name: "durasi", widget: "string", default: "Durasi" }
+      - { label: "Keterangan Durasi", name: "ket-durasi", widget: "string", default: "Per 12 Jam" }
+      - { label: "Label Fasilitas", name: "fasilitas", widget: "string", default: "Fasilitas" }
+      - { label: "Keterangan Fasilitas 1", name: "ket-fasilitas-1", widget: "string", default: "Mobil, Driver" }
+      - { label: "Keterangan Fasilitas 2", name: "ket-fasilitas-2", widget: "string", default: "BBM", required: false }
+      - { label: "Label Rute", name: "rute", widget: "string", default: "Rute" }
+      - { label: "Keterangan Rute Dalam Kota", name: "ket-rute", widget: "string", default: "Pemakaian dalam kota" }
+      - { label: "Keterangan Rute Luar Kota", name: "ex-rute", widget: "string", default: "Pemakaian luar kota harga call" }
+      - { label: "SKU", name: "sku", widget: "string", required: false }
+      - { label: "GTIN8", name: "gtin8", widget: "string", required: false }
+      - { label: "Price Valid Until (YYYYMMDD)", name: "priceValidUntil", widget: "string", default: "20261231", required: false }
+      - { label: "Ringkasan Artikel Produk", name: "artikel", widget: "text" }
+      - label: "Daftar Harga Per Range Wilayah"
+        name: "harga_range"
+        widget: "list"
+        required: false
+        summary: "{{fields.range}} ({{fields.harga}})"
+        fields:
+          - { label: "Nama Range", name: "range", widget: "string" }
+          - { label: "Wilayah / Kota Tujuan", name: "wilayah", widget: "string" }
+          - { label: "Harga Sewa", name: "harga", widget: "string" }
+      - { label: "Meta Description", name: "description", widget: "text" }
+      - { label: "Meta Keywords", name: "keyword", widget: "text" }
+      - { label: "Deskripsi Lengkap Produk", name: "body", widget: "markdown" }
+
+  - name: posts
+    label: Artikel / Blog Posting
+    folder: _posts
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    identifier_field: judul-post
+    fields:
+      - { label: "Bahasa", name: "language", widget: "string", default: "id" }
+      - { label: "Layout", name: "layout", widget: "hidden", default: "post" }
+      - { label: "Data Key / Urutan", name: "data-key", widget: "number", default: 1, value_type: "int", required: false }
+      - { label: "Judul Artikel", name: "judul-post", widget: "string" }
+      - { label: "Kategori / Kolom", name: "kolom", widget: "string", default: "NEWS" }
+      - { label: "Gambar Cover Artikel", name: "image", widget: "image", hint: "Rekomendasi ukuran: 900x600 px (rasio 3:2) agar proporsional dan tidak ter-stretch." }
+      - { label: "Nama Penulis", name: "nama-penulis", widget: "string", default: "Admin Bagus Evi Trans" }
+      - { label: "Tanggal Terbit", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: "Tanggal Update", name: "modified-date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: "Meta Description", name: "description", widget: "text" }
+      - { label: "Meta Keywords", name: "keyword", widget: "text" }
+      - { label: "Isi Artikel (Catatan: gunakan tag AMP <amp-img> jika menyisipkan gambar)", name: "body", widget: "markdown" }
+
+  - name: data_client
+    label: Testimoni Pelanggan
+    folder: _data-client
+    create: true
+    slug: "{{slug}}"
+    identifier_field: judul-komentar
+    fields:
+      - { label: "Bahasa", name: "language", widget: "string", default: "id" }
+      - { label: "Layout", name: "layout", widget: "hidden", default: "testimoni-item" }
+      - { label: "Data Key / Urutan", name: "data-key", widget: "number", default: 1, value_type: "int" }
+      - { label: "Foto Pelanggan", name: "image", widget: "image", required: false }
+      - { label: "Nama Pelanggan", name: "nama-client", widget: "string" }
+      - { label: "Unit Mobil yang Disewa", name: "nama-unit", widget: "string" }
+      - { label: "Tanggal Sewa", name: "tanggal-beli", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: "Judul Testimoni", name: "judul-komentar", widget: "string" }
+      - { label: "Rating (1 - 5)", name: "rating", widget: "number", min: 1, max: 5, default: 5, value_type: "int" }
+      - { label: "Isi Komentar", name: "komentar", widget: "text" }
+      - { label: "Meta Description", name: "description", widget: "text" }
+      - { label: "Meta Keywords", name: "keyword", widget: "text" }
+
+  - name: slider_desktop
+    label: Gambar Slider Desktop
+    folder: _data-slider-desktop
+    create: true
+    slug: "{{slug}}"
+    identifier_field: alt
+    fields:
+      - { label: "Gambar Banner Desktop", name: "amp-img", widget: "image" }
+      - { label: "Lebar (px)", name: "width", widget: "number", default: 980, value_type: "int" }
+      - { label: "Tinggi (px)", name: "height", widget: "number", default: 320, value_type: "int" }
+      - { label: "Alt Text Banner", name: "alt", widget: "string" }
+
+  - name: slider_mobile
+    label: Gambar Slider Mobile
+    folder: _data-slider-mobile
+    create: true
+    slug: "{{slug}}"
+    identifier_field: alt
+    fields:
+      - { label: "Gambar Banner Mobile", name: "amp-img", widget: "image" }
+      - { label: "Lebar (px)", name: "width", widget: "number", default: 320, value_type: "int" }
+      - { label: "Tinggi (px)", name: "height", widget: "number", default: 480, value_type: "int" }
+      - { label: "Alt Text Banner", name: "alt", widget: "string" }
+
+  - name: extra_data
+    label: Data Pricelist & FAQ
+    files:
+      - name: pricelist
+        label: Price List Sewa Kendaraan (Per Range)
+        file: _data/pricelist.yml
+        fields:
+          - { label: "Judul Pricelist", name: "judul", widget: "string", default: "Price List Sewa Kendaraan" }
+          - { label: "Aturan Waktu Sewa", name: "aturan_waktu", widget: "text" }
+          - label: "Daftar Range Wilayah"
+            name: "ranges"
+            widget: "list"
+            summary: "{{fields.nama}} — {{fields.wilayah}}"
+            fields:
+              - { label: "Nama Range", name: "nama", widget: "string" }
+              - { label: "Wilayah Tujuan", name: "wilayah", widget: "string" }
+              - { label: "Tampilkan Terbuka Default", name: "expanded", widget: "boolean", default: false }
+              - label: "Daftar Kendaraan & Harga"
+                name: "items"
+                widget: "list"
+                summary: "{{fields.kendaraan}} ({{fields.harga}})"
+                fields:
+                  - { label: "Nama Kendaraan", name: "kendaraan", widget: "string" }
+                  - { label: "Kategori", name: "tipe", widget: "select", options: ["Mobil", "Minibus"], default: "Mobil" }
+                  - { label: "Harga Sewa", name: "harga", widget: "string" }
+          - label: "Keterangan Tambahan"
+            name: "keterangan"
+            widget: "list"
+            field: { label: "Poin Keterangan", name: "item", widget: "string" }
+
+      - name: faq
+        label: Data FAQ (Tanya Jawab)
+        file: _data/faq.yml
+        fields:
+          - label: "Daftar FAQ"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.pertanyaan}}"
+            fields:
+              - { label: "Pertanyaan", name: "pertanyaan", widget: "string" }
+              - { label: "Jawaban", name: "jawaban", widget: "text" }
+              - { label: "Kategori", name: "kategori", widget: "string", default: "Umum", required: false }

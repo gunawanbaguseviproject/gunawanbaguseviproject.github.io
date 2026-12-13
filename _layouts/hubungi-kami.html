@@ -100,36 +100,32 @@
                                         {{ site.telephone-detail-kantor }}</a>
                                 </div>
                                 <div class="gr-pad-t">
+                                    <a href="{{ site.whatsapp-api }}" rel="noreferrer" title="WhatsApp Utama {{ site.telephone-detail }}"><amp-img src="/images/whatsapp.svg" width="15px" height="15px" alt="Whatsapp" title="Whatsapp" layout="fixed"></amp-img><strong> WhatsApp Utama:</strong><br>
+                                        {{ site.telephone-detail }}</a>
+                                </div>
+                                <div class="gr-pad-t">
                                     <a href="tel:+{{ site.telephone }}" title="{{ site.telephone-detail }}"><amp-img src="/images/phone.svg" width="15px" height="15px" alt="Telephone" title="Telephone" layout="fixed"></amp-img>
-                                        <strong>CS 1 - Telepon:</strong><br>
+                                        <strong> Telepon Utama:</strong><br>
                                         {{ site.telephone-detail }}</a>
                                 </div>
+                                {% if site.telephone2 and site.telephone2 != "" %}
                                 <div class="gr-pad-t">
-                                    <a href="sms:{{ site.telephone }}" title="{{ site.telephone-detail }}"><amp-img src="/images/sms.svg" width="15px" height="15px" alt="SMS" title="SMS" layout="fixed"></amp-img><strong> CS 1 - SMS:</strong><br>
-                                        {{ site.telephone-detail }}</a>
-                                </div>
-                                <div class="gr-pad-t">
-                                    <a href="{{ site.whatsapp-api }}" title="{{ site.telephone-detail }}"><amp-img src="/images/whatsapp.svg" width="15px" height="15px" alt="Whatsapp" title="Whatsapp" layout="fixed"></amp-img><strong> CS 1 - Whatsapp:</strong><br>
-                                        {{ site.telephone-detail }}</a>
-                                </div>
-                                <div class="gr-pad-t">
-                                    <a href="tel:+{{ site.telephone2 }}" title="{{ site.telephone-detail2 }}"><amp-img src="/images/phone.svg" width="15px" height="15px" alt="Telephone" title="Telephone" layout="fixed"></amp-img>
-                                        <strong>CS 2 - Telepon:</strong><br>
+                                    <a href="https://api.whatsapp.com/send?phone={{ site.telephone2 }}&text=Halo%20Admin%20CV.%20BAGUS%20EVI%20TRANS" rel="noreferrer" title="WhatsApp {{ site.telephone-detail2 }}"><amp-img src="/images/whatsapp.svg" width="15px" height="15px" alt="Whatsapp" title="Whatsapp" layout="fixed"></amp-img><strong> WhatsApp CS 2:</strong><br>
                                         {{ site.telephone-detail2 }}</a>
                                 </div>
+                                {% endif %}
+                                {% if site.telephone3 and site.telephone3 != "" %}
                                 <div class="gr-pad-t">
-                                    <a href="sms:{{ site.telephone2 }}" title="{{ site.telephone-detail2 }}"><amp-img src="/images/sms.svg" width="15px" height="15px" alt="SMS" title="SMS" layout="fixed"></amp-img><strong> CS 2 - SMS:</strong><br>
-                                        {{ site.telephone-detail2 }}</a>
-                                </div>
-                                <div class="gr-pad-t">
-                                    <a href="tel:+{{ site.telephone3 }}" title="{{ site.telephone-detail3 }}"><amp-img src="/images/phone.svg" width="15px" height="15px" alt="Telephone" title="Telephone" layout="fixed"></amp-img>
-                                        <strong>CS 3 - Telepon:</strong><br>
+                                    <a href="https://api.whatsapp.com/send?phone={{ site.telephone3 }}&text=Halo%20Admin%20CV.%20BAGUS%20EVI%20TRANS" rel="noreferrer" title="WhatsApp {{ site.telephone-detail3 }}"><amp-img src="/images/whatsapp.svg" width="15px" height="15px" alt="Whatsapp" title="Whatsapp" layout="fixed"></amp-img><strong> WhatsApp CS 3:</strong><br>
                                         {{ site.telephone-detail3 }}</a>
                                 </div>
+                                {% endif %}
+                                {% if site.telephone4 and site.telephone4 != "" %}
                                 <div class="gr-pad-t">
-                                    <a href="sms:{{ site.telephone3 }}" title="{{ site.telephone-detail3 }}"><amp-img src="/images/sms.svg" width="15px" height="15px" alt="SMS" title="SMS" layout="fixed"></amp-img><strong> CS 3 - SMS:</strong><br>
-                                        {{ site.telephone-detail3 }}</a>
+                                    <a href="https://api.whatsapp.com/send?phone={{ site.telephone4 }}&text=Halo%20Admin%20CV.%20BAGUS%20EVI%20TRANS" rel="noreferrer" title="WhatsApp {{ site.telephone-detail4 }}"><amp-img src="/images/whatsapp.svg" width="15px" height="15px" alt="Whatsapp" title="Whatsapp" layout="fixed"></amp-img><strong> WhatsApp CS 4:</strong><br>
+                                        {{ site.telephone-detail4 }}</a>
                                 </div>
+                                {% endif %}
                                 <br>
                                 <div class="gr-pad-t">
                                     <div class="float-left">

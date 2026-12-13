@@ -1,0 +1,8 @@
+---
+layout: null
+permalink: /api/faq.json
+---
+{
+  "company": {{ site.company | jsonify }},
+  "faq": {{ site.data.faq.items | jsonify }}
+}
