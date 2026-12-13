@@ -56,7 +56,7 @@
                 </div>
                 <div class="card-panel">
                     <h1 class="card-title">{{ page.title }} - {{ site.company }}</h1>
-                    <p class="info">{{ page.info }} <a href="/#artikel-home">Selanjutnya ...</a></p>
+                    <p class="info">{{ page.info }} <a href="/#faq">Lihat FAQ ...</a></p>
                 </div>
             </li>
         </div>
@@ -143,11 +143,14 @@
                 {% endfor %}
             </div>
             {% include pricelist.html %}
+            {% assign trimmed_content = content | strip_html | strip %}
+            {% if trimmed_content != "" %}
             <div class="card cr-popular" id="artikel-home">
                 <div class="card-panel">
                     {{ content | markdownify }}
                 </div>
             </div>
+            {% endif %}
             <!--Berita Terbaru-->
             <li class="card cr-popular">
                 <h2>Blog</h2>

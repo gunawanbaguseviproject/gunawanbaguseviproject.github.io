@@ -83,7 +83,7 @@ collections:
           - { label: "Meta Keywords", name: "keyword", widget: "text" }
           - { label: "Gambar Utama", name: "image", widget: "image" }
           - { label: "Info Singkat Beranda", name: "info", widget: "text" }
-          - { label: "Konten Artikel Beranda (HTML/Markdown)", name: "body", widget: "markdown" }
+          - { label: "Konten Artikel Beranda (Opsional)", name: "body", widget: "markdown", required: false }
 
       - name: harga
         label: Halaman Harga Sewa
@@ -332,5 +332,5 @@ collections:
             summary: "{{fields.pertanyaan}}"
             fields:
               - { label: "Pertanyaan", name: "pertanyaan", widget: "string" }
-              - { label: "Jawaban", name: "jawaban", widget: "text" }
+              - { label: "Jawaban", name: "jawaban", widget: "markdown" }
               - { label: "Kategori", name: "kategori", widget: "string", default: "Umum", required: false }

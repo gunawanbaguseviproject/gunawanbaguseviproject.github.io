@@ -6,7 +6,7 @@
             {% for item in site.data.faq.items %}
             <section>
                 <h3 class="faq-question">{{ item.pertanyaan }}</h3>
-                <p class="info faq-answer">{{ item.jawaban }}</p>
+                <div class="info faq-answer">{{ item.jawaban | markdownify }}</div>
             </section>
             {% endfor %}
         </amp-accordion>
@@ -22,7 +22,7 @@
           "name": {{ item.pertanyaan | jsonify }},
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": {{ item.jawaban | jsonify }}
+            "text": {{ item.jawaban | markdownify | strip_html | strip | jsonify }}
           }
         }{% unless forloop.last %},{% endunless %}
         {% endfor %}
