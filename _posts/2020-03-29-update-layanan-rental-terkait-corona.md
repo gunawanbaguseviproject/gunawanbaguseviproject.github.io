@@ -2,12 +2,12 @@
 language: id
 layout: post
 data-key: 1
-image: /images/kelly-sikkema-WIYtZU3PxsI-unsplash.jpg
-nama-penulis: Denny Rakhmad Widi Ashari
-date: 2020-02-23
-modified-date: 2020-03-29
 judul-post: Update layanan rental terkait Corona / COVID19
 kolom: NEWS
+image: /images/kelly-sikkema-WIYtZU3PxsI-unsplash.jpg
+nama-penulis: Denny Rakhmad Widi Ashari, M.E.
+date: 2020-02-23
+modified-date: 2026-12-13
 description: Pilihan layanan rental mobil Surabaya di CV. Bagus Evi Trans dengan protokol kebersihan armada, driver profesional, dan rute lengkap Jawa Timur.
 keyword: layanan rental mobil surabaya, sewa mobil sidoarjo, armada bersih terawat, CV. Bagus Evi Trans, bagusevitrans.com
 ---
