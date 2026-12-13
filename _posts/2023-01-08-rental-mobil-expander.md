@@ -2,12 +2,12 @@
 language: id
 layout: post
 data-key: 1
-image: /images/samuel-foster-cQWXGcHwVrg-unsplash.jpg
-nama-penulis: Denny Rakhmad Widi Ashari
-date: 2023-01-08
-modified-date: 2023-01-08
 judul-post: Rental Mobil Xpander di Surabaya & Sidoarjo
 kolom: NEWS
+image: /images/samuel-foster-cQWXGcHwVrg-unsplash.jpg
+nama-penulis: Denny Rakhmad Widi Ashari, M.E.
+date: 2023-01-08
+modified-date: 2026-12-13
 description: Sewa Mitsubishi Xpander di Surabaya dan Sidoarjo bersama CV. Bagus Evi Trans. Kabin nyaman, armada terawat, dan driver berpengalaman untuk perjalanan keluarga maupun bisnis.
 keyword: rental mobil xpander surabaya, sewa xpander sidoarjo, sewa mobil keluarga surabaya, CV. Bagus Evi Trans, bagusevitrans.com
 ---
